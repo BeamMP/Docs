@@ -57,6 +57,7 @@ Here are all the stock maps:
 - /levels/west_coast_usa/info.json
 - /levels/driver_training/info.json
 - /levels/derby/info.json
+- /levels/snowy_mountain/info.json
 
 ### Customize the look of your server name
 
