@@ -22,7 +22,9 @@ If multiple IP addresses within the range of ``100.64.x.x``-``100.127.x.x`` or `
     The official ranges for local networks are as follows: ``10.0.0.xxx`` - ``192.168.xxx.xxx`` - ```172.16.xxx.xxx``
 
 ## Method 2:
-Find out the WAN IP on your router by looking it up on its interface. Compare it to the IP posted on e.g. https://whatsmyip.org . If they are NOT the same, you are behind a CGNAT.
+Find out the WAN IP on your router by looking it up on its interface. Compare it to the IP posted on e.g. https://whatsmyip.org . If they are NOT the same, you are behind a CGNAT, or behind a second router in your own home (double NAT). A double NAT you can fix yourself: put the ISP's modem/router into bridge mode, or the second router into access point mode.
+
+A free online [CGNAT checker](https://nardeboon.io/tools/cgnat-checker) can do this comparison for you: it reads your public IP, compares it with the WAN IP you type in, and tells CGNAT and a double NAT apart.
 
 ## Method 3/Solution:
 Call your Internet Service Provider for assistance.
