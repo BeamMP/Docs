@@ -44,7 +44,7 @@ The setup consists of the following steps, you should follow all of them.
 
     *Please see [this guide on how to port forward](port-forwarding.md)*
 
-??? Abstract "Partnered hosting services"
+??? Abstract "Partnered hosting services (paid)"
 
 * [Horizon Hosting](https://hrzn.link/beammp)
 * [RackGenius](https://rackgeni.us/beammp-plans)
