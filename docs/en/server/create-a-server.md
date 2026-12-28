@@ -29,7 +29,7 @@ The setup consists of the following steps, you should follow all of them.
 
 !!! info
 
-    If you are on a cloud VM, Rootserver, or plan on hosting this server locally (with players in the same house as you), you may be able to skip this step.
+    If you are on a Virtual Private Server (VPS), other cloud VM, Rootserver, or plan on hosting this server locally (with players in the same house as you), you may be able to skip this step.
     This step is necessary if you want someone **outside** of your household to join your home-hosted server (outside of your local network).
 
     !!! danger ":material-scale-balance: DISCLAIMER:"
