@@ -23,8 +23,9 @@ Please make sure to read the [LICENSE](https://raw.githubusercontent.com/BeamMP/
 
 If you haven't chosen a VPS to host your server on yet, check out our **Partnered Hosting Services (paid)**:
 
-??? Abstract "Partnered hosting services"
+??? Abstract "Partnered hosting services (paid)"
 
+    (We take no responsibility for any content on any externally linked services or websites.)
     * [Horizon Hosting](https://hrzn.link/beammp)
     * [RackGenius](https://rackgeni.us/beammp-plans)
     * [Connect Hosting](https://connecthosting.net/beammp)
@@ -39,7 +40,6 @@ If you haven't chosen a VPS to host your server on yet, check out our **Partnere
     * [Winheberg](https://winheberg.fr/offres/gaming/beammp?lang=en)
     * [Wabbanode](https://wabbanode.com/partner/beammp)
     * [Iceline Hosting](https://iceline-hosting.com/games/beammp)
-    (We take no responsibility for any content on any externally linked services or websites.)
 
 ### **1. Setting up the VPS**
 

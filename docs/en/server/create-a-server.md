@@ -2,8 +2,9 @@
 
 ## **Creating a Server**
 Basics of setting up the server application
-This guide covers the full setup to host a server **at home**.
-For a quick-start guide for your VPS hosted server, visit [How to create a server](https://docs.beammp.com/server/setup-vps/)
+This guide covers the full setup to host a server **at home** (or root-server).
+For a quick-start guide for your VPS hosted server, visit [How to host a server via VPS](https://docs.beammp.com/server/setup-vps/).
+(That guide does not cover cloud VM Systems but only egg/image based VPS services)
 
 ---
 ### **Overview**
@@ -18,7 +19,7 @@ Getting a server up and running is a process of a few steps! If you run into any
 
 Please make sure to read the [LICENSE](https://raw.githubusercontent.com/BeamMP/BeamMP-Server/master/LICENSE) of the server before use.
 
-Note: _The server only supports IPv4\. If you don't know which one you have, look at the IP address you see on [_whatsmyip.org_](https://www.whatsmyip.org/) - if it contains_ `_:_` _colons, it's **IPv6**. In that case, you should investigate further whether you also have an IPv4. You can call your ISP to find this out, or ask someone who lives with you (if they're tech-savvy, they might know!). IPv6 support is planned.
+Note: _The server only supports IPv4. If you don't know which one you have, look at the IP address you see on [_whatsmyip.org_](https://www.whatsmyip.org/) - if it contains_ `_:_` _colons, it's **IPv6**. In that case, you should investigate further whether you also have an IPv4. You can call your ISP to find this out, or ask someone who lives with you (if they're tech-savvy, they might know!). IPv6 support is planned._
 
 ## Setting up the Server
 
@@ -28,7 +29,7 @@ The setup consists of the following steps, you should follow all of them.
 
 !!! info
 
-    If you are on a VPS (Virtual Private Server), Rootserver, or plan on hosting this server locally (with players in the same house as you), you can skip this step.
+    If you are on a Virtual Private Server (VPS), other cloud VM, Rootserver, or plan on hosting this server locally (with players in the same house as you), you may be able to skip this step.
     This step is necessary if you want someone **outside** of your household to join your home-hosted server (outside of your local network).
 
     !!! danger ":material-scale-balance: DISCLAIMER:"
@@ -43,23 +44,24 @@ The setup consists of the following steps, you should follow all of them.
 
     *Please see [this guide on how to port forward](port-forwarding.md)*
 
-#### Partnered Hosting Services (paid):
+??? Abstract "Partnered hosting services (paid)"
 
-* [Horizon Hosting](https://hrzn.link/beammp)
-* [RackGenius](https://rackgeni.us/beammp-plans)
-* [Connect Hosting](https://connecthosting.net/beammp)
-* [Assetto Hosting](https://assettohosting.com/en/games/beamng)
-* [ZAP-Hosting](https://zap-hosting.com/itsbeammp)
-* [HostHavoc](https://hosthavoc.com/)
-* [PedalHost](https://pedal.host/)
-* [Vyper Hosting](https://vyperhosting.com/r/beammp)
-* [BisectHosting](https://www.bisecthosting.com/beammp-server-hosting)
-* [Four Seasons Hosting](https://fourseasonshosting.com)
-* [Vertuo Hosting](https://vertuohosting.com)
-* [Winheberg](https://winheberg.fr/offres/gaming/beammp?lang=en)
-* [Wabbanode](https://wabbanode.com/partner/beammp)
-* [Iceline Hosting](https://iceline-hosting.com/games/beammp)
-
+    (We take no responsibility for any content on any externally linked services or websites.)
+    * [Horizon Hosting](https://hrzn.link/beammp)
+    * [RackGenius](https://rackgeni.us/beammp-plans)
+    * [Connect Hosting](https://connecthosting.net/beammp)
+    * [Assetto Hosting](https://assettohosting.com/en/games/beamng)
+    * [ZAP-Hosting](https://zap-hosting.com/itsbeammp)
+    * [HostHavoc](https://hosthavoc.com/)
+    * [PedalHost](https://pedal.host/)
+    * [Vyper Hosting](https://vyperhosting.com/r/beammp)
+    * [BisectHosting](https://www.bisecthosting.com/beammp-server-hosting)
+    * [Four Seasons Hosting](https://fourseasonshosting.com)
+    * [Vertuo Hosting](https://vertuohosting.com)
+    * [Winheberg](https://winheberg.fr/offres/gaming/beammp?lang=en)
+    * [Wabbanode](https://wabbanode.com/partner/beammp)
+    * [Iceline Hosting](https://iceline-hosting.com/games/beammp)
+    
 
 #### 1.1 Firewall
 
