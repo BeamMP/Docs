@@ -40,7 +40,7 @@ Make sure you have basic development tools installed, often found in packages, f
 !!!note "Unofficial Packages"
 
       Some distributions have community-maintained BeamMP packages available.
-      Keep in mind that these packages are unofficial, and may not always be up-to-date.
+      Keep in mind that these packages are unofficial, and may not always be up-to-date. BeamMP will not provide support for or guarantee the operation these packages, use is at your **OWN RISK**
       
       - Arch / SteamOS: [`beammp-launcher-git`](https://aur.archlinux.org/packages/beammp-launcher-git) *⁽ᴬᵁᴿ⁾*
       
