@@ -46,22 +46,22 @@ The setup consists of the following steps, you should follow all of them.
 
 ??? Abstract "Partnered hosting services (paid)"
 
-* [Horizon Hosting](https://hrzn.link/beammp)
-* [RackGenius](https://rackgeni.us/beammp-plans)
-* [Connect Hosting](https://connecthosting.net/beammp)
-* [Assetto Hosting](https://assettohosting.com/en/games/beamng)
-* [ZAP-Hosting](https://zap-hosting.com/itsbeammp)
-* [HostHavoc](https://hosthavoc.com/)
-* [PedalHost](https://pedal.host/)
-* [Vyper Hosting](https://vyperhosting.com/r/beammp)
-* [BisectHosting](https://www.bisecthosting.com/beammp-server-hosting)
-* [Four Seasons Hosting](https://fourseasonshosting.com)
-* [Vertuo Hosting](https://vertuohosting.com)
-* [Winheberg](https://winheberg.fr/offres/gaming/beammp?lang=en)
-* [Wabbanode](https://wabbanode.com/partner/beammp)
-* [Iceline Hosting](https://iceline-hosting.com/games/beammp)
-(We take no responsibility for any content on any externally linked services or websites.)
-
+    (We take no responsibility for any content on any externally linked services or websites.)
+    * [Horizon Hosting](https://hrzn.link/beammp)
+    * [RackGenius](https://rackgeni.us/beammp-plans)
+    * [Connect Hosting](https://connecthosting.net/beammp)
+    * [Assetto Hosting](https://assettohosting.com/en/games/beamng)
+    * [ZAP-Hosting](https://zap-hosting.com/itsbeammp)
+    * [HostHavoc](https://hosthavoc.com/)
+    * [PedalHost](https://pedal.host/)
+    * [Vyper Hosting](https://vyperhosting.com/r/beammp)
+    * [BisectHosting](https://www.bisecthosting.com/beammp-server-hosting)
+    * [Four Seasons Hosting](https://fourseasonshosting.com)
+    * [Vertuo Hosting](https://vertuohosting.com)
+    * [Winheberg](https://winheberg.fr/offres/gaming/beammp?lang=en)
+    * [Wabbanode](https://wabbanode.com/partner/beammp)
+    * [Iceline Hosting](https://iceline-hosting.com/games/beammp)
+    
 
 #### 1.1 Firewall
 
